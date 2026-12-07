@@ -1,2 +1,5 @@
 myenv/
 100-test/
+*/test
+*.py
+
